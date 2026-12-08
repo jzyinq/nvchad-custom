@@ -580,7 +580,7 @@ local plugins = {
     "coder/claudecode.nvim",
     dependencies = { "folke/snacks.nvim" },
     opts = {
-      terminal_cmd = "~/.local/bin/claude", -- Point to local installation
+      terminal_cmd = "claude", -- resolved via PATH; install location differs per machine
       terminal = {
         split_width_percentage = 0.5,
       },
